@@ -11,6 +11,8 @@
   An unnecessarily serious commitment to something entirely unnecessary.
 </p>
 
+<p align="center"><strong>English</strong> · <a href="README.ko.md">한국어</a></p>
+
 <p align="center">
   <a href="https://uselessrock.com/"><strong>Meet the rock ↗</strong></a>
   &nbsp;·&nbsp;

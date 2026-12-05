@@ -2,6 +2,8 @@
 
 Public milestones from the Department of Unnecessary Progress.
 
+**English** · [한국어](CHANGELOG.ko.md)
+
 [← Project overview](README.md) · [Roadmap](ROADMAP.md)
 
 ## v0.1 — The Beginning of Nothing
